@@ -1,0 +1,30 @@
+//login  => login form
+//register => register form
+
+npm i react-router 
+
+style-------------npm i sass
+
+api use karne ke liye frontend me ----- packege use karte hai (npm i axios)
+
+cors ka use ek website se doosre website me access karne ke liye kiya jata hai (npm i cors)
+
+googel auth kaise impliment karte hai???-------github repo diff backend video
+
+ui layer kabhi bhi direct backend se communicate nhi karti hai  ui ka main kaam hota hai user enterface dikhana eska code components and pages folder ke under likhte hai
+
+Fronted me four layer hote hai 
+1.UI--------------UI dhikhana user ko or navigate karna
+
+2.hooks-----------mange karna state and api layer ko
+3.state-----------manage karna 
+                loding ,user ,post list, error
+4.API-------------Backend se communicate karna 
+
+backend se koi bhi kaam hga wo auth.api.js file se hoga frontend me authantication se ralated
+
+context api and redux
+
+HIDRETION --DATA LAKE AAN OR dikhana
+
+{(tokenbacklisting)}

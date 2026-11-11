@@ -1,0 +1,13 @@
+ai ko manupulate karne se bachane keliye topics build karte wakt ai ko
+
+1  Defensive Techniques
+   ...Input Sanitization
+   ...Output Filtering 
+   ....Adversarial Training 
+2   Alignment & Guardrails
+...RLHF (Reinforcement Learning from Human Feedback)
+...Guardrail Frameworks
+
+3   Prompt Architecture
+....System Prompts
+...Context Isolation

@@ -1,0 +1,26 @@
+npm i bcryptjs  --- ye use hota hai password ko sequire karne ke liye
+crytpo  ---- ye ek low level ki library hai
+
+npm i melter ---- hum fronted   file ke data ko read karne ke liye use karte hai
+ ************************DOCUMENTETION READ KARNA START KARNA HAI 
+post {
+    caption:String,
+    img_url:String,
+    createdAt:Date-time
+    user:userId
+}
+
+
+
+server per file ko store nhi karte hai cloud storege provider per store karte hai
+
+server per kyu nhi karte hai----- cost kam hoti hai
+server hamare file ko temporary save karta hai
+jo name se fronted file send karta hai usi name se backend file recive and save karta hai
+
+Server se data cloudStorage me data store KARNA***********************Image kit use karte HAI
+
+
+
+requist ke liye --------------------konsa user server me requist kar rha hai Token ki help se pata karta hai server 
+token hamere server ne create kiya hai ya kisi or server ne pata lagane ke liye hum ----------JWT-SECRET   ka use karte hai

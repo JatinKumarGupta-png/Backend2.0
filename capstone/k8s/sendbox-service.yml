@@ -1,0 +1,12 @@
+kind: Service
+apiVersion: v1
+metadata:
+  name:  sendbox-service
+spec:
+  selector:
+    app:  sendbox
+  type:  ClusterIP 
+  ports:
+  - name:  main-sendbox-port
+    port:  80
+    targetPort:  3000
